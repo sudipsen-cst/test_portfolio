@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Salauddin Rifat | Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body class="bg-base-100 text-base-content antialiased">
+    <!-- Navbar -->
+    <header class="sticky top-0 z-50 backdrop-blur-md bg-base-100/80 border-b border-base-200">
+        <div class="navbar max-w-6xl mx-auto px-4">
+            <div class="navbar-start">
+                <div class="dropdown">
+                    <div tabindex="0" role="button" class="btn btn-ghost lg:hidden" aria-label="Open menu">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M4 6h16M4 12h8m-8 6h16" />
+                        </svg>
+                    </div>
+                    <ul tabindex="0"
+                        class="menu menu-sm dropdown-content bg-base-100 rounded-box z-10 mt-3 w-52 p-2 shadow-lg border border-base-200">
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#projects">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <a class="btn btn-ghost text-xl tracking-wide font-bold">Rifat<span class="text-primary">.</span></a>
+            </div>
+
+            <div class="navbar-center hidden lg:flex">
+                <ul class="menu menu-horizontal px-1 gap-2 font-medium">
+                    <li><a href="#about" class="hover:text-primary transition-colors">About</a></li>
+                    <li><a href="#skills" class="hover:text-primary transition-colors">Skills</a></li>
+                    <li><a href="#projects" class="hover:text-primary transition-colors">Projects</a></li>
+                    <li><a href="#contact" class="hover:text-primary transition-colors">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="navbar-end">
+                <a href="#contact" class="btn btn-primary btn-sm px-5 rounded-full">Hire Me</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero / Banner -->
+    <section class="hero min-h-[80vh] bg-base-200/50 py-12">
+        <div class="hero-content flex-col lg:flex-row-reverse gap-12 max-w-6xl mx-auto px-4">
+            <div class="relative">
+                <div class="absolute -inset-1 rounded-2xl bg-gradient-to-r from-primary to-secondary blur opacity-25"></div>
+                <img alt="Salauddin Rifat"
+                    src="https://img.daisyui.com/images/stock/photo-1635805737707-575885ab0820.webp"
+                    class="relative max-w-xs md:max-w-sm rounded-2xl shadow-xl object-cover aspect-square" />
+            </div>
+
+            <div class="text-center lg:text-left">
+                <div class="badge badge-outline badge-primary mb-4 px-3 py-2">Computer Science & Technology</div>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight">
+                    Hi, I'm <span class="text-primary">Salauddin Rifat</span>
+                </h1>
+                
+                <p class="py-4 text-base-content/80 text-lg max-w-xl">
+                    Class Representative (4th Semester) passionate about software engineering, clean code, and technology leadership.
+                </p>
+
+                <div class="flex flex-wrap gap-4 justify-center lg:justify-start pt-2">
+                    <a href="#contact" class="btn btn-primary rounded-full px-6">Get in Touch</a>
+                    <button class="btn btn-outline rounded-full px-6">Download CV</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 max-w-6xl mx-auto px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold">About Me</h2>
+            <div class="w-12 h-1 bg-primary mx-auto mt-2 rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="card bg-base-100 border border-base-200 p-6 rounded-xl shadow-xs hover:shadow-md transition-shadow">
+                <h3 class="text-xl font-bold mb-2 text-primary">Academic Status</h3>
+                <p class="text-base-content/70">Currently pursuing Computer Science & Technology (4th Semester) with a focus on core programming and modern web concepts.</p>
+            </div>
+
+            <div class="card bg-base-100 border border-base-200 p-6 rounded-xl shadow-xs hover:shadow-md transition-shadow">
+                <h3 class="text-xl font-bold mb-2 text-primary">Leadership</h3>
+                <p class="text-base-content/70">Serving as Class Representative, coordinating communication between faculty and students, and organizing academic activities.</p>
+            </div>
+
+            <div class="card bg-base-100 border border-base-200 p-6 rounded-xl shadow-xs hover:shadow-md transition-shadow">
+                <h3 class="text-xl font-bold mb-2 text-primary">Goal</h3>
+                <p class="text-base-content/70">Aspiring Full-Stack Developer driven to build efficient, user-centric web applications and solve real-world problems.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-base-200/50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl font-bold">Skills & Technologies</h2>
+                <div class="w-12 h-1 bg-primary mx-auto mt-2 rounded-full"></div>
+            </div>
+
+            <div class="flex flex-wrap justify-center gap-3 max-w-3xl mx-auto">
+                <span class="badge badge-lg border-base-300 bg-base-100 p-4 font-medium">HTML5 & CSS3</span>
+                <span class="badge badge-lg border-base-300 bg-base-100 p-4 font-medium">Tailwind CSS</span>
+                <span class="badge badge-lg border-base-300 bg-base-100 p-4 font-medium">daisyUI</span>
+                <span class="badge badge-lg border-base-300 bg-base-100 p-4 font-medium">JavaScript (ES6+)</span>
+                <span class="badge badge-lg border-base-300 bg-base-100 p-4 font-medium">Git & GitHub</span>
+                <span class="badge badge-lg border-base-300 bg-base-100 p-4 font-medium">C / C++ Basics</span>
+                <span class="badge badge-lg border-base-300 bg-base-100 p-4 font-medium">Class Management</span>
+                <span class="badge badge-lg border-base-300 bg-base-100 p-4 font-medium">Problem Solving</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 max-w-6xl mx-auto px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold">Projects</h2>
+            <div class="w-12 h-1 bg-primary mx-auto mt-2 rounded-full"></div>
+        </div>
+
+        <div id="projectCards" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <!-- data should be placed here --> 
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-base-200/50">
+        <div class="max-w-xl mx-auto px-4">
+            <div class="text-center mb-10">
+                <h2 class="text-3xl font-bold">Get In Touch</h2>
+                <div class="w-12 h-1 bg-primary mx-auto mt-2 rounded-full"></div>
+                <p class="text-base-content/70 mt-3">Feel free to reach out for collaborations or inquiries.</p>
+            </div>
+
+            <form class="card bg-base-100 border border-base-200 p-6 rounded-2xl shadow-xs space-y-4">
+                <div>
+                    <label class="label text-sm font-medium">Name</label>
+                    <input type="text" placeholder="Your Name" class="input input-bordered w-full rounded-lg" required />
+                </div>
+                <div>
+                    <label class="label text-sm font-medium">Email</label>
+                    <input type="email" placeholder="your.email@example.com" class="input input-bordered w-full rounded-lg" required />
+                </div>
+                <div>
+                    <label class="label text-sm font-medium">Message</label>
+                    <textarea placeholder="Your message..." class="textarea textarea-bordered w-full h-32 rounded-lg" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary w-full rounded-lg">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer footer-center p-6 bg-base-100 text-base-content border-t border-base-200">
+        <aside>
+            <p>© 2026 Salauddin Rifat. Built with Tailwind CSS & daisyUI.</p>
+        </aside>
+    </footer>
+
+    <!-- JS file -->
+    <script src="/script/index.js"></script>
+</body>
+
+</html>
